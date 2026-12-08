@@ -6,6 +6,10 @@ public class ArticleDTO {
     private String title;
     private String content;
 
+    public ArticleEntity toEntity(){
+       return new ArticleEntity(title, content);
+    }
+
     public String getTitle() {
         return title;
     }
@@ -20,9 +24,5 @@ public class ArticleDTO {
 
     public void setContent(String content) {
         this.content = content;
-    }
-
-    public ArticleEntity toEntity() {
-        코드보여주세요 교수님
     }
 }

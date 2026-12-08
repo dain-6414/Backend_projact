@@ -1,0 +1,16 @@
+{{> layouts/header }}
+
+<h1> 게시판 글쓰기 </h1>
+
+{{ myName }}
+
+    <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">제목 : id= {{resultAn.id}} </label>
+        <input readonly value={{resultAn.title}} name="title" type="text" class="form-control" id="exampleFormControlInput1" placeholder="제목 입력">
+    </div>
+    <div class="mb-3">
+        <label for="exampleFormControlTextarea1" class="form-label">내용</label>
+        <textarea readonly name="content" class="form-control" id="exampleFormControlTextarea1" rows="3">{{resultAn.content}}</textarea>
+    </div>
+
+{{> layouts/footer }}
