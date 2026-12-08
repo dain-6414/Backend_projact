@@ -1,0 +1,16 @@
+{{> layouts/header }}
+
+<h1> 게시판 글쓰기 </h1>
+<form action="/article/new" method="post">
+    <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">제목</label>
+        <input type="text" class="form-control" id="exampleFormControlInput1" placeholder="제목 입력">
+    </div>
+    <div class="mb-3">
+        <label for="exampleFormControlTextarea1" class="form-label">Example textarea</label>
+        <textarea name="content" class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+    </div>
+    <button type="submit" class="btn btn-warning">완료</button>
+</form>
+
+{{> layouts/footer }}
